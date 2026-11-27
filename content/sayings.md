@@ -1,0 +1,13 @@
+---
+title: "Sayings"
+---
+
+Some of the things Joe liked to say, often enough that they became part of the family's own vocabulary.
+
+The advice flag is not up.
+
+In response to an A or B question, such as "Do you want eggs or pancakes?": Yes.
+
+Lord love a duck.
+
+The thing about "Assume" is it makes an _Ass_ out of _You_ and _me_.
