@@ -23,7 +23,7 @@ Jazz and Luke
 
 To get started, please follow these steps:
 
-1. Install [Claude Code](https://claude.com/claude-code) on your computer. This should take only a few minutes to set up if you've never used it. Once you have Claude Code open, you can, if you need help with the steps below, ask it to help you by simply saying "please help me with this" and then pasting this document into Claude Code.
+1. Install [Claude Code](https://claude.com/claude-code) on your computer. This should take only a few minutes to set up if you've never used it. Once you have Claude Code open, you can, if you need help with the steps below, ask it to help you by simply saying "please help me with this, walking me through each step one at a time," and then pasting this document into Claude Code.
 2. Make a free [GitHub](https://github.com) account on https://github.com/.
 3. Go to [github.com/jazzlw/joeweisman](https://github.com/jazzlw/joeweisman) and click **Fork** near the top right — that makes your own copy of the whole project, under your own GitHub account. Your site will have its own GitHub url, something like `github.com/<your username>/<your project name>`. At this point anything you change will change for _your_ site, not ours. 
 4. So far, once you fork, the site is not on your computer yet, it is just on GitHub. To get it to your computer to work on it, clone _your fork_ (not the original site) to your computer (GitHub's green **Code** button gives you the command to copy and paste), and then open that folder in Claude Code. One way to do this is to open Claude Code and give it the URL to your site and say, "please clone this so we can work on it."
