@@ -11,3 +11,13 @@ Some of the things Joe liked to say, often enough that they became part of the f
 - Lord love a duck.
 
 - The thing about "Assume" is it makes an _Ass_ out of _You_ and _me_.
+
+- Always say "yes."
+
+- Eh, it will probably be fine.
+
+- Dunno (post-stroke)
+
+- All of my opinions are facts.
+
+  
