@@ -16,8 +16,12 @@ Some of the things Joe liked to say, often enough that they became part of the f
 
 - Eh, it will probably be fine.
 
-- Dunno (post-stroke)
-
 - All of my opinions are facts.
+
+- Beats the sh*t out of me!
+
+- It won't take any time at all! It just takes doing it!
+
+- I was wrong once.
 
   
