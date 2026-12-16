@@ -24,4 +24,8 @@ Some of the things Joe liked to say, often enough that they became part of the f
 
 - I was wrong once.
 
-  
+- If it doesn’t hurt, it’s under seasoned.
+
+- Million dollar ideas are a dime a dozen.
+
+- If it ain't broke, don't fix it.
