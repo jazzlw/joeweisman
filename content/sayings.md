@@ -29,3 +29,7 @@ Some of the things Joe liked to say, often enough that they became part of the f
 - Million dollar ideas are a dime a dozen.
 
 - If it ain't broke, don't fix it.
+
+- Hunger is the best sauce.
+
+  
